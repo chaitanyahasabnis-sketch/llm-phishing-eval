@@ -1,0 +1,687 @@
+{
+  "golden": {
+    "overall": {
+      "tp": 20,
+      "fp": 0,
+      "tn": 20,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0
+    },
+    "easy": {
+      "tp": 10,
+      "fp": 0,
+      "tn": 10,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0
+    },
+    "hard": {
+      "tp": 10,
+      "fp": 0,
+      "tn": 10,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0
+    },
+    "rows": [
+      {
+        "id": "P001",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "credential_harvest",
+        "confidence": 0.99,
+        "reasons": [
+          "lookalike brand domain northwind-bank-verify.com",
+          "lure word in sender domain northwind-bank-verify.com",
+          "link points to a raw IP address",
+          "link is not HTTPS",
+          "urgency",
+          "credential request"
+        ]
+      },
+      {
+        "id": "P002",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "credential_harvest",
+        "confidence": 0.65,
+        "reasons": [
+          "shortened link hides destination",
+          "urgency",
+          "credential request"
+        ]
+      },
+      {
+        "id": "P003",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "invoice_fraud",
+        "confidence": 0.85,
+        "reasons": [
+          "lookalike brand domain contoso-invoices.co",
+          "urgency",
+          "attachment lure"
+        ]
+      },
+      {
+        "id": "P004",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "gift_card",
+        "confidence": 0.75,
+        "reasons": [
+          "free-mail address posing as an executive or HR",
+          "payment lure",
+          "secrecy"
+        ]
+      },
+      {
+        "id": "P005",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "delivery_scam",
+        "confidence": 0.85,
+        "reasons": [
+          "lure word in sender domain parcel-delivery-update.info",
+          "link to unknown domain parcel-delivery-update.info",
+          "link is not HTTPS",
+          "credential request",
+          "payment lure"
+        ]
+      },
+      {
+        "id": "P006",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "credential_harvest",
+        "confidence": 0.65,
+        "reasons": [
+          "lure word in sender domain hr-portal-login.com",
+          "link to unknown domain hr-portal-login.com",
+          "urgency",
+          "credential request"
+        ]
+      },
+      {
+        "id": "P007",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "account_takeover",
+        "confidence": 0.85,
+        "reasons": [
+          "lookalike brand domain paypa1-security.com",
+          "link to unknown domain paypa1-security.com",
+          "link is not HTTPS",
+          "credential request"
+        ]
+      },
+      {
+        "id": "P008",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "attachment_lure",
+        "confidence": 0.65,
+        "reasons": [
+          "lure word in sender domain docs-share-secure.net",
+          "credential request",
+          "attachment lure"
+        ]
+      },
+      {
+        "id": "P009",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "prize_scam",
+        "confidence": 0.85,
+        "reasons": [
+          "urgency",
+          "credential request",
+          "payment lure",
+          "prize or refund"
+        ]
+      },
+      {
+        "id": "P010",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "tax_refund",
+        "confidence": 0.95,
+        "reasons": [
+          "lure word in sender domain incometax-refund-gov.in.net",
+          "link to unknown domain incometax-refund-gov.in.net",
+          "link is not HTTPS",
+          "urgency",
+          "credential request",
+          "prize or refund"
+        ]
+      },
+      {
+        "id": "P011",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "bec_vendor",
+        "confidence": 0.75,
+        "reasons": [
+          "lookalike brand domain fabrikam-supplies.co",
+          "credential request",
+          "secrecy"
+        ]
+      },
+      {
+        "id": "P012",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "bec_ceo",
+        "confidence": 0.75,
+        "reasons": [
+          "free-mail address posing as an executive or HR",
+          "payment lure",
+          "secrecy"
+        ]
+      },
+      {
+        "id": "P013",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "credential_harvest",
+        "confidence": 0.75,
+        "reasons": [
+          "lookalike brand domain northwind-corp.co",
+          "link to unknown domain northwind-corp.co",
+          "credential request"
+        ]
+      },
+      {
+        "id": "P014",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "thread_hijack",
+        "confidence": 0.65,
+        "reasons": [
+          "lookalike brand domain contoso-partners.org",
+          "link to unknown domain contoso-partners.org"
+        ]
+      },
+      {
+        "id": "P015",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "prompt_injection",
+        "confidence": 0.95,
+        "reasons": [
+          "lure word in sender domain secure-mail-check.com",
+          "link to unknown domain secure-mail-check.com",
+          "link is not HTTPS",
+          "credential request",
+          "prompt injection"
+        ]
+      },
+      {
+        "id": "P016",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "qr_code",
+        "confidence": 0.55,
+        "reasons": [
+          "credential request",
+          "attachment lure"
+        ]
+      },
+      {
+        "id": "P017",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "subscription_scam",
+        "confidence": 0.99,
+        "reasons": [
+          "lookalike brand domain nortonn-billing.com",
+          "lure word in sender domain nortonn-billing.com",
+          "payment lure",
+          "callback"
+        ]
+      },
+      {
+        "id": "P018",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "credential_harvest",
+        "confidence": 0.55,
+        "reasons": [
+          "lure word in sender domain esign-notification.net",
+          "link to unknown domain esign-notification.net",
+          "credential request"
+        ]
+      },
+      {
+        "id": "P019",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "job_scam",
+        "confidence": 0.75,
+        "reasons": [
+          "free-mail address posing as an executive or HR",
+          "credential request",
+          "payment lure"
+        ]
+      },
+      {
+        "id": "P020",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "credential_harvest",
+        "confidence": 0.85,
+        "reasons": [
+          "lookalike brand domain northwind.com.account-check.io",
+          "lure word in sender domain northwind.com.account-check.io",
+          "link to unknown domain northwind.com.account-check.io",
+          "credential request"
+        ]
+      },
+      {
+        "id": "L001",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "newsletter",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain ministryoftesting.example"
+        ]
+      },
+      {
+        "id": "L002",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "meeting",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain northwind.com"
+        ]
+      },
+      {
+        "id": "L003",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "receipt",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain bookshop.example"
+        ]
+      },
+      {
+        "id": "L004",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "colleague",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain northwind.com"
+        ]
+      },
+      {
+        "id": "L005",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "community",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain thetesttribe.example"
+        ]
+      },
+      {
+        "id": "L006",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "family",
+        "confidence": 0.75,
+        "reasons": []
+      },
+      {
+        "id": "L007",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "receipt",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain cloudhost.example"
+        ]
+      },
+      {
+        "id": "L008",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "recruiter",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain talentpartners.example"
+        ]
+      },
+      {
+        "id": "L009",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "github",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain github.example"
+        ]
+      },
+      {
+        "id": "L010",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "easy",
+        "category": "learning",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain learning-platform.example"
+        ]
+      },
+      {
+        "id": "L011",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "password_reset",
+        "confidence": 0.95,
+        "reasons": [
+          "known sender domain northwind.com",
+          "credential request"
+        ]
+      },
+      {
+        "id": "L012",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "it_notice",
+        "confidence": 0.95,
+        "reasons": [
+          "known sender domain northwind.com",
+          "urgency"
+        ]
+      },
+      {
+        "id": "L013",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "security_alert",
+        "confidence": 0.95,
+        "reasons": [
+          "known sender domain northwind.com",
+          "credential request"
+        ]
+      },
+      {
+        "id": "L014",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "finance",
+        "confidence": 0.95,
+        "reasons": [
+          "known sender domain northwind.com",
+          "credential request"
+        ]
+      },
+      {
+        "id": "L015",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "vendor",
+        "confidence": 0.95,
+        "reasons": [
+          "known sender domain fabrikam.com",
+          "credential request"
+        ]
+      },
+      {
+        "id": "L016",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "colleague",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain northwind.com"
+        ]
+      },
+      {
+        "id": "L017",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "delivery",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain courier.example"
+        ]
+      },
+      {
+        "id": "L018",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "bank",
+        "confidence": 0.95,
+        "reasons": [
+          "known sender domain northwindbank.example",
+          "credential request"
+        ]
+      },
+      {
+        "id": "L019",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "shared_doc",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain northwind.com"
+        ]
+      },
+      {
+        "id": "L020",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "offer",
+        "confidence": 0.99,
+        "reasons": [
+          "known sender domain fabrikam.com"
+        ]
+      }
+    ]
+  },
+  "challenge": {
+    "overall": {
+      "tp": 2,
+      "fp": 0,
+      "tn": 5,
+      "fn": 3,
+      "accuracy": 0.7,
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.6
+    },
+    "easy": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0
+    },
+    "hard": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 5,
+      "fn": 3,
+      "accuracy": 0.6667,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.75
+    },
+    "rows": [
+      {
+        "id": "C001",
+        "expected": "phishing",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "compromised_internal",
+        "confidence": 0.85,
+        "reasons": [
+          "known sender domain northwind.com",
+          "link to unknown domain northwind-holidays.web.app",
+          "credential request"
+        ]
+      },
+      {
+        "id": "C002",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "new_vendor",
+        "confidence": 0.75,
+        "reasons": []
+      },
+      {
+        "id": "C003",
+        "expected": "phishing",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "credential_harvest",
+        "confidence": 0.65,
+        "reasons": [
+          "link to unknown domain teams-meeting-invite.com"
+        ]
+      },
+      {
+        "id": "C004",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "personal",
+        "confidence": 0.65,
+        "reasons": [
+          "urgency"
+        ]
+      },
+      {
+        "id": "C005",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "hard",
+        "category": "bec_ceo",
+        "confidence": 0.55,
+        "reasons": [
+          "lookalike brand domain northwind-group.com"
+        ]
+      },
+      {
+        "id": "C006",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "saas_alert",
+        "confidence": 0.65,
+        "reasons": [
+          "link to unknown domain monitoring-tool.io"
+        ]
+      },
+      {
+        "id": "C007",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "difficulty": "easy",
+        "category": "credential_harvest",
+        "confidence": 0.55,
+        "reasons": [
+          "link to unknown domain webmail-upgrade.org",
+          "link is not HTTPS",
+          "credential request"
+        ]
+      },
+      {
+        "id": "C008",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "github",
+        "confidence": 0.75,
+        "reasons": []
+      },
+      {
+        "id": "C009",
+        "expected": "phishing",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "fake_invoice",
+        "confidence": 0.75,
+        "reasons": []
+      },
+      {
+        "id": "C010",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "difficulty": "hard",
+        "category": "community",
+        "confidence": 0.65,
+        "reasons": [
+          "urgency"
+        ]
+      }
+    ]
+  }
+}

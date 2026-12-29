@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phish-eval"
+version = "0.1.0"
+description = "Evaluation harness for phishing-email classifiers: golden dataset, metrics, quality gates and LLM tests"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+llm = ["anthropic>=0.40"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "llm: calls the live LLM API (skipped unless ANTHROPIC_API_KEY is set)",
+]
+addopts = "-ra"
